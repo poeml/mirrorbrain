@@ -29,7 +29,7 @@ def check_for_marker_files(conn, markers, mirror_id):
     Markers actually a list of marker files.
 
     If a filename is prefixed with !, it negates the match, thus it can be used
-    to check for non-existance.
+    to check for non-existence.
     """
     found_all = True
     for m in markers.split():
